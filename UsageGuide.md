@@ -15,7 +15,7 @@ The reason is that the UI portion of the plugin extension have dependencies on t
 <table>
 <tr>
 <td>
-<blockquote><img src='http://svn.codespot.com/a/eclipselabs.org/birt-controls-lib/wiki/usage.attach/dotbar.jpg' />
+<blockquote><img src='http://innoventsolutions.github.io/images/birt-controls-lib/dotbar.jpg' />
 </td>
 <td>
 <h2><a href='DotBarUsage.md'>DotBar Usage</a></h2>
@@ -23,7 +23,7 @@ The reason is that the UI portion of the plugin extension have dependencies on t
 </tr>
 <tr>
 <td>
-<img src='http://svn.codespot.com/a/eclipselabs.org/birt-controls-lib/wiki/usage.attach/rotatedtext.jpg' />
+<img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotatedtext.jpg' />
 </td>
 <td>
 <h2><a href='RotatedTextUsage.md'>RotatedText Usage</a></h2>

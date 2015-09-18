@@ -11,7 +11,7 @@ RotatedText control listed at the end of the ReportItems section.  (see right).<
 </li></ul><blockquote>Are available in the $ECLIPSE_HOME/plugins directory of your application.<br>
 </td>
 <td>
-<img src='http://svn.codespot.com/a/eclipselabs.org/birt-controls-lib/wiki/usage.attach/palette.png' />
+<img src='http://innoventsolutions.github.io/images/birt-controls-lib/palette.png' />
 </td>
 </tr>
 </table></blockquote>
@@ -22,4 +22,4 @@ To use the RotatedText drag it into a cell in any data powered container [List, 
 </li><li>Font, Size, Style, and Color apply to the text from the expression.<br>
 </li><li>Wrap Point controls the point at which the text will wrap.<br>
 </li><li>Link URL allows you to create a hyper link for the control.<br>
-<img src='http://svn.codespot.com/a/eclipselabs.org/birt-controls-lib/wiki/rotated.attach/editor.png' /></li></ul>
+<img src='http://innoventsolutions.github.io/images/birt-controls-lib/editor.png' /></li></ul>
