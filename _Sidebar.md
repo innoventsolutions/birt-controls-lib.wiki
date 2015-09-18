@@ -1,8 +1,8 @@
-[Installation](Installation.md)
+[Installation](Installation)
 
-[Usage Guide](UsageGuide.md)
+[Usage Guide](UsageGuide)
 
-[DotBar Usage](DotBarUsage.md)
+[DotBar Usage](DotBarUsage)
 
-[RotatedText Usage](RotatedTextUsage.md)
+[RotatedText Usage](RotatedTextUsage)
 
