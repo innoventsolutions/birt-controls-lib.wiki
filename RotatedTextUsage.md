@@ -22,4 +22,4 @@ To use the RotatedText drag it into a cell in any data powered container [List, 
 </li><li>Font, Size, Style, and Color apply to the text from the expression.<br>
 </li><li>Wrap Point controls the point at which the text will wrap.<br>
 </li><li>Link URL allows you to create a hyper link for the control.<br>
-<img src='http://innoventsolutions.github.io/images/birt-controls-lib/editor.png' /></li></ul>
+<img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotated_text_editor.png' /></li></ul>

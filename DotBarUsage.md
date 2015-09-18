@@ -17,7 +17,7 @@ RotatedText control listed at the end of the ReportItems section.  (see right).<
 </table></blockquote>
 
 To use the DotBar drag it into a cell in any data powered container [List, Table, Grid, CrossTab].  After dropping the DotBar control into the cell, you will see the DotBar editor.  You can get back to the DotBar editor by either double clicking on the control, or by going to the General tab in the Property Editor.
-![http://innoventsolutions.github.io/images/birt-controls-lib/editor.png](http://innoventsolutions.github.io/images/birt-controls-lib/editor.png)
+![http://innoventsolutions.github.io/images/birt-controls-lib/dotbar_editor.png](http://innoventsolutions.github.io/images/birt-controls-lib/dotbar_editor.png)
 
 Controlling the DotBar is fairly easy, there are just three basic sections.  The general section is first and controls the data and how it will be displayed.<p>
 <ul><li>Expression is any expression that evaluates to an Integer.<br>
