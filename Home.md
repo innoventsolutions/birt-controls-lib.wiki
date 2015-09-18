@@ -45,7 +45,7 @@ To get started see the <a href='UsageGuide.md'>Usage Guide</a>
 
 <table width='60%'>
 <tr>
-<td><a href='http://www.blackboard.com'>http://innoventsolutions.github.io/images/birt-controls-lib/Powered_Bb_090.png </a></td>
+<td><a href='http://www.blackboard.com'><img src="http://innoventsolutions.github.io/images/birt-controls-lib/Powered_Bb_090.png"/></a></td>
 <td align='right'><a href='http://www.innoventsolutions.com/birt-consulting.html'><img src='http://www.innoventsolutions.com/pics/logo_innovent.gif' /></a> </td>
 </tr>
 </table>
