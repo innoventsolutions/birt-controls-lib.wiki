@@ -1,5 +1,5 @@
 # Organization #
-This project generates two new ReportItem components, the RotatedTextItem and DotBar.
+This project generates two new ReportItem components, RotatedText and DotBar.
 
 The project is split into two separate plugins:
   * bb-birt-controls
