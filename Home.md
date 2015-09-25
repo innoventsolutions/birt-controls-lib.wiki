@@ -28,9 +28,9 @@ Based on example code from the BIRT repository, the **Rotated Text** control pro
 </table></blockquote>
 
 This project will provide production ready controls that give your report developers new items to effectively communicate through their reports.  In addition, this project provides best practice implementations that can be used to create your own BIRT ReportItem  extensions.
-
+<br>
 VERSION RULES
-*** If you are using BIRT 2.3.2, then use version 2.3.2.X.**<p>
+<ul><li>If you are using BIRT 2.3.2, then use version 2.3.2.X.</li></ul>
 <ul><li>If you are using BIRT 2.5.1 or later, then use version 2.5.1.X. <b></li></ul></b>
 
 <a href='http://www.blackboard.com'>Blackboard, Inc.</a> develops solutions for the K-12 school, college campus, workplace, and community that increase the impact of education by transforming the experience of education.  Blackboard has chosen BIRT as its reporting and business intelligence tool.<br>
