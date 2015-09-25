@@ -2,13 +2,12 @@
 <tr>
 <blockquote><td valign='top'>
 <h1>Installation</h1>
-The first step is to insure that the plugins have been installed on your system.  If you look in the palette view you should see both the DotBar and the<br>
-RotatedText control listed at the end of the ReportItems section.  (see right).</blockquote>
+The first step is to insure that the plugins have been installed on your system.  If you look in the palette view you should see both the DotBar and the RotatedText control listed at the end of the ReportItems section.  (see right).</blockquote>
 
-<blockquote>If you do not see the controls, then there is an issue in your plugin installation.  Please verify that the both the:<br>
+<blockquote>If you do not see the controls, then there is an issue in your plugin installation.  Please verify that both:<br>
 </blockquote><ul><li>birt.controls.jar<br>
 </li><li>birt.controls.ui.jar<br>
-</li></ul><blockquote>Are available in the $ECLIPSE_HOME/plugins directory of your application.<br>
+</li></ul><blockquote>are available in the $ECLIPSE_HOME/plugins directory of your application.<br>
 </td>
 <td>
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/palette.png' />
