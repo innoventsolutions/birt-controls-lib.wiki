@@ -7,7 +7,7 @@ This project consists of two new BIRT controls.
 <table>
 <tr>
 <td width='50%'>
-When building reports, it is very easy to overload report users with numbers.  The **DotBar** gives a quick visual representation of numeric values.  The control supports wrapping in easily countable values and either a vertical or horizontal orientation.<br>
+When building reports, it is very easy to overload report users with numbers.  The <b>DotBar</b> gives a quick visual representation of numeric values.  The control supports wrapping in easily countable values and either a vertical or horizontal orientation.<br>
 <br>
 The control supports multiple shapes (dots, triangles, and squares), colors, and fonts to improve user accessibility.<br>
 </td>
@@ -19,7 +19,7 @@ The control supports multiple shapes (dots, triangles, and squares), colors, and
 <td width='50%'>
 Rotating text within a report is useful when trying to conserve space on the page.  The standard BIRT palette does not support rotated text.</blockquote>
 
-Based on example code from the BIRT repository, the **Rotated Text** control provides a production ready implementation that you can use in your project.  This implementation includes support for font, color, line wrapping and hyper-links.<br>
+Based on example code from the BIRT repository, the <b>RotatedText</b> control provides a production ready implementation that you can use in your project.  This implementation includes support for font, color, line wrapping and hyper-links.<br>
 </td>
 <td width='50%'>
 <blockquote><img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotated_text.png' />
