@@ -2,8 +2,7 @@
 <tr>
 <blockquote><td valign='top'>
 <h1>Installation</h1>
-The first step is to insure that the plugins have been installed on your system.  If you look in the palette view you should see both the DotBar and the<br>
-RotatedText control listed at the end of the ReportItems section.  (see right).</blockquote>
+The first step is to insure that the plugins have been installed on your system.  If you look in the palette view you should see both the <b>DotBar</b> and the <b>RotatedText</b> control listed at the end of the ReportItems section.  (see right).</blockquote>
 
 <blockquote>If you do not see the controls, then there is an issue in your plugin installation.  Please verify that the both the:<br>
 </blockquote><ul><li>birt.controls.jar<br>
@@ -21,5 +20,5 @@ To use the RotatedText drag it into a cell in any data powered container [List, 
 </li><li>Angle is the angle that the text will appear at.<br>
 </li><li>Font, Size, Style, and Color apply to the text from the expression.<br>
 </li><li>Wrap Point controls the point at which the text will wrap.<br>
-</li><li>Link URL allows you to create a hyper link for the control.<br>
+</li><li>Link URL allows you to create a hyper link for the control.<br><p>
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotated_text_editor.png' /></li></ul>
