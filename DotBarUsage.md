@@ -2,7 +2,7 @@
 <tr>
 <blockquote><td valign='top'>
 <h1>Installation</h1>
-The first step is to insure that the plugins have been installed on your system.  If you look in the palette view you should see both the DotBar and the RotatedText control listed at the end of the ReportItems section.  (see right).</blockquote>
+The first step is to insure that the plugins have been installed on your system.  If you look in the Palette view you should see both the <b>DotBar</b> and the <b>RotatedText</b> control listed at the end of the ReportItems section.  (see right).</blockquote>
 
 <blockquote>If you do not see the controls, then there is an issue in your plugin installation.  Please verify that both:<br>
 </blockquote><ul><li>birt.controls.jar<br>
@@ -15,15 +15,17 @@ The first step is to insure that the plugins have been installed on your system.
 </tr>
 </table></blockquote>
 
-To use the DotBar drag it into a cell in any data powered container [List, Table, Grid, CrossTab].  After dropping the DotBar control into the cell, you will see the DotBar editor.  You can get back to the DotBar editor by either double clicking on the control, or by going to the General tab in the Property Editor.
+To use the <b>DotBar</b> drag it into a cell in any data powered container [List, Table, Grid, CrossTab].  After dropping the DotBar control into the cell, you will see the DotBar editor.  You can get back to the DotBar editor by either double clicking on the control, or by going to the General tab in the Property Editor.
+
 ![http://innoventsolutions.github.io/images/birt-controls-lib/dotbar_editor.png](http://innoventsolutions.github.io/images/birt-controls-lib/dotbar_editor.png)
 
 Controlling the DotBar is fairly easy, there are just three basic sections.  The general section is first and controls the data and how it will be displayed.<p>
 <ul><li>Expression is any expression that evaluates to an Integer.<br>
+</li><li>Designer Display Value only works at design time and controls how many dots show up in your layout view.<br>
 </li><li>Orientation controls whether the dots will go left to right first or up and down.<br>
 </li><li>Wrap Point will control how many dots are on a row or column before they wrap. <p>
 <blockquote>(Typically you will use either 5 or 10, numbers that make it easier to compare at a  glance.)<br>
-</blockquote></li><li>Designer Display Value only works at design time and controls how many dots show up in your layout view.</li></ul>
+</blockquote></li></ul>
 
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/general.png' />
 
