@@ -45,4 +45,5 @@ By default the DotBar does not display the numeric value, to turn this on use th
 You may say why do I have to control Width/Height and Size.  Height/Width are a reservation for how much space you are reserving for the number. The size is how the number will appear. </li></ul>
 
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/number.png' />
+
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/dot_example.png' />
