@@ -20,5 +20,5 @@ To use the RotatedText drag it into a cell in any data powered container [List, 
 </li><li>Angle is the angle that the text will appear at.<br>
 </li><li>Font, Size, Style, and Color apply to the text from the expression.<br>
 </li><li>Wrap Point controls the point at which the text will wrap.<br>
-</li><li>Link URL allows you to create a hyper link for the control.<br><p>
-<img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotated_text_editor.png' /></li></ul>
+</li><li>Link URL allows you to create a hyper link for the control.<br><p></li></ul>
+<img src='http://innoventsolutions.github.io/images/birt-controls-lib/rotated_text_editor.png' />
