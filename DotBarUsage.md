@@ -37,13 +37,11 @@ The shape, color, and size of the symbol can be controlled through the Dot secti
 
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/dot.png' />
 
-By default the DotBar does not display the numeric value.  The number can be shown using the number section.<p>
+By default the DotBar does not display the numeric value, to turn this on use the number section.<p>
 <ul><li>Position controls whether the number shows up and if it is before or after the dots.<br>
 </li><li>Font, Bold, Italic and Color all control the look of the number.<br>
 </li><li>Width and Height control how much space will be reserved for the number.<br>
 </li><li>Size controls the font size.<br>
-You may say why do I have to control Width/Height and Size.  Height/Width are a reservation for how much space you are reserving for the number.<br>
-The size is how the number will be.  Future editions of the DotBar may scan ahead through the list of all values to dynamically calculate the Height/Width,<br>
-but they are not in this revision of the control.</li></ul>
+You may say why do I have to control Width/Height and Size.  Height/Width are a reservation for how much space you are reserving for the number. The size is how the number will appear. </li></ul>
 
 <img src='http://innoventsolutions.github.io/images/birt-controls-lib/number.png' />
