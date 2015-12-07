@@ -24,7 +24,7 @@ EventHandlerTest cannot use Mockito so instead it starts up a BIRT engine, runs 
 
 1. Add the plug-in jar you created in step 1.
 
-1. From the BIRT runtime library, add org.eclipse.birt.runtime_4.5.0.jar, org.w3c.css.sac_1.3.1.v200903091627.jar, and all org.apache.batik.*.jar.
+1. From the 4.5.0 BIRT runtime library, add org.eclipse.birt.runtime_4.5.0.jar, org.w3c.css.sac_1.3.1.v200903091627.jar, and all org.apache.batik.*.jar.
 
 1. Add hamcrest-core-1.3.jar which you can obtain from search.maven.org.
 
