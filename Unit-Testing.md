@@ -1,3 +1,5 @@
+All unit tests can be found in the test-src folder in the eclipse project.
+
 ## Mocked Unit Tests
 
 The following unit tests can be run from within the eclipse environment with no preparation:
