@@ -9,7 +9,15 @@ The following unit tests can be run from within the eclipse environment with no 
 * RotatedTextItemFactoryTest
 * RotatedTextPresentationImplTest
 
-These tests use Mockito to simulate the BIRT runtime environment. To run one of these tests from within the eclipse environment, right-click on the java file, choose run-as and then junit test.
+These tests use Mockito to simulate the BIRT runtime environment. To run these you'll need to add the following jars to the project build path.
+
+* byte-buddy-0.6.14.jar
+* hamcrest-core-1.3.jar
+* junit-4.12.jar
+* mockito-core-2.0.31-beta.jar
+* objenesis-2.2.jar
+
+To run one of these tests from within the eclipse environment, right-click on the java file, choose run-as and then junit test.
 
 ## Report Engine Unit Tests
 
